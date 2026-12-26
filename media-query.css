@@ -1,0 +1,200 @@
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .reveal.isVisible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .heroContent {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .heroText {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aboutContent {
+    grid-template-columns: 1fr;
+    gap: var(--space-7);
+  }
+
+  .aboutVisual {
+    max-width: 55rem;
+    margin-inline: auto;
+  }
+
+  .aboutText {
+    align-items: center;
+    text-align: center;
+  }
+
+  .servicesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .processGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1023px) {
+  .projectsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skillsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablet and larger screens */
+
+@media (min-width: 768px) {
+  .navMenu {
+    display: flex;
+  }
+}
+/* Mobile navigation */
+@media (max-width: 767px) {
+  .navMenu {
+    display: none;
+  }
+
+  .navMenu.isOpen {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: var(--space-5) var(--container-padding);
+    background-color: var(--sec-bckg);
+    border-bottom: var(--border) var(--brd-color);
+  }
+
+  .navMenu ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-5);
+  }
+
+  .menuToggle {
+    display: block;
+  }
+
+  .headerCta {
+    display: none;
+  }
+
+  .heroContent {
+    min-height: auto;
+    gap: var(--space-6);
+  }
+
+  .heroActions {
+    justify-content: center;
+  }
+
+  .badge {
+    text-align: center;
+    line-height: var(--lh-ui);
+  }
+
+  .hero.section {
+    padding-top: var(--space-6);
+  }
+
+  .aboutContent {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutHighlights {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutImage {
+    min-height: auto;
+  }
+
+  .projectsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .skillsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contactContent {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .contactInfo {
+    padding-block: 0;
+  }
+
+  .footerContent {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footerBrand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionHeader {
+    margin-bottom: var(--space-6);
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .btn {
+    min-width: 10rem;
+  }
+
+  .processGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .processCard {
+    min-height: auto;
+  }
+
+  .contactForm {
+    padding: var(--space-4);
+  }
+
+  .footerContent {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .footerBrand {
+    grid-column: auto;
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

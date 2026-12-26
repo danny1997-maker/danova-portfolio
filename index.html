@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080B14" />
+    <meta
+      name="description"
+      content="DANOVA creates modern websites, engaging AI-powered content, and digital marketing solutions to help businesses build their online presence and grow."
+    />
+    <meta
+      property="og:description"
+      content="DANOVA creates modern websites, engaging AI-powered content, and digital marketing solutions to help businesses grow."
+    />
+    <meta
+      property="og:image"
+      content="https://yourdomain.com/icon/Site-preview-image.avif"
+    />
+    <meta property="og:url" content="https://yourdomain.com/" />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="global.css" />
+    <link rel="stylesheet" href="component.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="media-query.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/icon" href="Icons/Site-favicon.avif" />
+    <script
+      src="https://kit.fontawesome.com/b0296c056d.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="danova.js" defer></script>
+    <title>DANOVA | Web Development, AI Content & Digital Marketing</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="headerContent">
+          <!-- Logo -->
+          <a href="#home" class="logo" aria-label="DANOVA - Home">
+            DANOVA<span>.</span>
+          </a>
+          <!-- Navigation -->
+          <nav id="mobileMenu" class="navMenu" aria-label="Main navigation">
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <!-- Contact button -->
+          <a href="#contact" class="btn btn-primary headerCta"> Let's Talk </a>
+          <!-- Mobile menu button -->
+          <button
+            class="menuToggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <section class="hero section" id="home">
+        <div class="container">
+          <div class="heroContent">
+            <!-- Hero Text -->
+            <div class="heroText">
+              <span class="badge">
+                WEB DEVELOPER | DIGITAL MARKETER | AI CONTENT CREATOR
+              </span>
+              <h1>I build digital experiences that bring ideas to life.</h1>
+              <p>
+                I create responsive websites, develop engaging AI-powered
+                content, and help businesses strengthen their online presence
+                through digital marketing.
+              </p>
+              <div class="heroActions">
+                <a href="#projects" class="btn btn-primary">Explore My Work</a>
+                <a href="#contact" class="btn btn-secondary"
+                  >Let's Work Together</a
+                >
+              </div>
+            </div>
+
+            <!-- Hero Visual -->
+            <div class="heroVisual">
+              <img
+                src="Images/Hero-image.avif"
+                alt="Futuristic DANOVA workspace representing web development, digital marketing and AI content creation"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Section -->
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="aboutContent">
+            <!-- About Visual -->
+            <div class="aboutVisual">
+              <img
+                src="Images/About-me.avif"
+                alt="Portrait of DANOVA, web developer and digital creative"
+                class="aboutImage"
+              />
+            </div>
+
+            <!-- About Text -->
+            <div class="aboutText">
+              <span class="badge">GET TO KNOW ME</span>
+
+              <h2>Turning ideas into meaningful digital experiences.</h2>
+
+              <p>
+                I'm a digital creative with a passion for building websites,
+                creating engaging content, and helping businesses grow online.
+              </p>
+
+              <p>
+                My work brings together web development, digital marketing, and
+                AI-powered content creation. I enjoy combining creativity with
+                practical problem-solving to build solutions that serve real
+                people and businesses.
+              </p>
+
+              <p>
+                I'm constantly learning, experimenting, and improving my skills
+                to deliver better digital experiences.
+              </p>
+              <div class="aboutHighlights">
+                <div class="highlightItem">
+                  <h3>Web Development</h3>
+                  <p>Responsive websites and modern web experiences.</p>
+                </div>
+
+                <div class="highlightItem">
+                  <h3>Digital Marketing</h3>
+                  <p>Campaign support and online business growth.</p>
+                </div>
+
+                <div class="highlightItem">
+                  <h3>AI Content</h3>
+                  <p>Creative visuals and engaging promotional content.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="sectionHeader">
+            <span class="badge">WHAT I DO</span>
+            <h2>Services that bring ideas to life.</h2>
+            <p>
+              I combine technology and creativity to help businesses build,
+              connect, and grow online.
+            </p>
+          </div>
+
+          <div class="servicesGrid">
+            <!-- Web Development -->
+            <article class="serviceCard card">
+              <div class="serviceIcon">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+              </div>
+              <h3>Web Development</h3>
+              <p>
+                Responsive, user-friendly websites designed to give businesses a
+                strong and professional online presence.
+              </p>
+              <a href="#projects" class="serviceLink">
+                View my work
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+
+            <!-- Digital Marketing -->
+            <article class="serviceCard card">
+              <div class="serviceIcon">
+                <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              </div>
+              <h3>Digital Marketing</h3>
+              <p>
+                Social media campaign support and promotional strategies that
+                help businesses reach and engage their target audience.
+              </p>
+              <a href="#projects" class="serviceLink">
+                View my work
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+
+            <!-- AI Content Creation -->
+            <article class="serviceCard card">
+              <div class="serviceIcon">
+                <i
+                  class="fa-solid fa-wand-magic-sparkles"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <h3>AI Content Creation</h3>
+              <p>
+                Creative AI-assisted visuals and promotional videos that help
+                brands communicate their message effectively.
+              </p>
+              <a href="#projects" class="serviceLink">
+                View my work
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="sectionHeader">
+            <span class="badge">MY RECENT WORK</span>
+            <h2>Projects that reflect my skills.</h2>
+            <p>A selection of digital projects and campaigns I've worked on.</p>
+          </div>
+
+          <div class="projectsGrid">
+            <!-- Project 1 -->
+            <article class="projectCard card">
+              <div class="projectImage">
+                <img
+                  src="Images/GPWH-image.avif"
+                  alt="Gift Pure Wellness Herbs website preview"
+                />
+              </div>
+              <div class="projectInfo">
+                <span class="badge">WEB DEVELOPMENT</span>
+                <h3>Gift Pure Wellness Herbs</h3>
+                <p>
+                  An e-commerce website featuring product browsing, cart
+                  functionality, and payment integration with Paystack.
+                </p>
+                <div class="projectTech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>Netlify</span>
+                </div>
+                <a href="#" class="projectLink"
+                  >View Project
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="projectCard card">
+              <div class="projectImage">
+                <img
+                  src="Images/promo-flyer.avif"
+                  alt="Salon promotional campaign preview"
+                />
+              </div>
+              <div class="projectInfo">
+                <span class="badge">DIGITAL MARKETING</span>
+                <h3>Salon Promotional Campaign</h3>
+                <p>
+                  Supported a seven-day promotional campaign through social
+                  media advertising, promotional video editing, and creative
+                  design.
+                </p>
+                <div class="projectTech">
+                  <span>TikTok Ads</span>
+                  <span>Instagram</span>
+                  <span>Canva</span>
+                  <span>CapCut</span>
+                </div>
+                <a href="#contact" class="projectLink"
+                  >Discuss a Project
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="projectCard card">
+              <div class="projectImage">
+                <img
+                  src="Images/AURELLE_Scene_01_Reveal.avif"
+                  alt="AI-generated creative content preview"
+                />
+              </div>
+              <div class="projectInfo">
+                <span class="badge">AI CONTENT CREATION</span>
+                <h3>AI Creative Content</h3>
+                <p>
+                  AI-assisted visual concepts and promotional video content
+                  created for digital storytelling and brand communication.
+                </p>
+                <div class="projectTech">
+                  <span>AI Tools</span>
+                  <span>CapCut</span>
+                  <span>Video Editing</span>
+                </div>
+                <a href="#contact" class="projectLink"
+                  >Discuss a Project
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="skills section" id="skills">
+        <div class="container">
+          <div class="sectionHeader">
+            <span class="badge">MY EXPERTISE</span>
+            <h2>Skills and tools I work with.</h2>
+            <p>
+              The technologies and creative tools I use to bring digital ideas
+              to life.
+            </p>
+          </div>
+
+          <div class="skillsGrid">
+            <article class="skillCard card">
+              <i class="fa-solid fa-code"></i>
+              <h3>Web Development</h3>
+              <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+                <li>WordPress</li>
+                <li>Netlify</li>
+              </ul>
+            </article>
+
+            <article class="skillCard card">
+              <i class="fa-solid fa-chart-line"></i>
+              <h3>Digital Marketing</h3>
+              <ul>
+                <li>Social Media Marketing</li>
+                <li>TikTok Ads</li>
+                <li>Instagram Marketing</li>
+                <li>Campaign Support</li>
+                <li>Canva</li>
+              </ul>
+            </article>
+
+            <article class="skillCard card">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <h3>AI Content Creation</h3>
+              <ul>
+                <li>AI Image Generation</li>
+                <li>AI Video Generation</li>
+                <li>Creative Direction</li>
+                <li>CapCut Editing</li>
+                <li>Promotional Content</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section" id="process">
+        <div class="container">
+          <div class="sectionHeader">
+            <span class="badge">MY WORKFLOW</span>
+            <h2>From idea to execution.</h2>
+            <p>
+              A simple, collaborative process designed to turn ideas into
+              meaningful digital experiences.
+            </p>
+          </div>
+
+          <div class="processGrid">
+            <article class="processCard card">
+              <span class="processNumber">01</span>
+              <div class="processIcon">
+                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+              </div>
+              <h3>Discover</h3>
+              <p>
+                I learn about your goals, understand your needs, and identify
+                the right direction for your project.
+              </p>
+            </article>
+
+            <article class="processCard card">
+              <span class="processNumber">02</span>
+              <div class="processIcon">
+                <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+              </div>
+              <h3>Plan</h3>
+              <p>
+                I develop a clear strategy, organize the ideas, and map out the
+                steps needed to achieve your goals.
+              </p>
+            </article>
+
+            <article class="processCard card">
+              <span class="processNumber">03</span>
+              <div class="processIcon">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+              </div>
+              <h3>Create</h3>
+              <p>
+                I bring the plan to life through development, creative
+                production, or digital marketing execution.
+              </p>
+            </article>
+
+            <article class="processCard card">
+              <span class="processNumber">04</span>
+              <div class="processIcon">
+                <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+              </div>
+              <h3>Deliver</h3>
+              <p>
+                I review the work, make necessary refinements, and prepare the
+                final result for delivery.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="sectionHeader">
+            <span class="badge">GET IN TOUCH</span>
+            <h2>Have a project in mind?</h2>
+            <p>
+              Let's discuss your ideas and explore how we can bring them to
+              life.
+            </p>
+          </div>
+
+          <div class="contactContent">
+            <!-- Contact information -->
+            <div class="contactInfo">
+              <span class="contactEyebrow">LET'S CONNECT</span>
+
+              <h3>Let's create something meaningful together.</h3>
+
+              <p>
+                Whether you need a website, digital marketing support, or
+                creative AI-powered content, I'd love to hear from you.
+              </p>
+
+              <div class="contactDetails">
+                <div class="contactDetail">
+                  <div class="contactIcon">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h4>Email</h4>
+                    <p>Send me a message through the form.</p>
+                  </div>
+                </div>
+
+                <div class="contactDetail">
+                  <div class="contactIcon">
+                    <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h4>Opportunities</h4>
+                    <p>Open to projects, collaborations and opportunities.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contactAvailability">
+                <span class="availabilityDot"></span>
+                Available for new opportunities
+              </div>
+            </div>
+
+            <!-- Contact form -->
+            <form
+              class="contactForm"
+              id="contactForm"
+              action="/api/contact"
+              method="POST"
+            >
+              <div class="formGroup honeypot" aria-hidden="true">
+                <label for="contactWebsite">Leave this field empty</label>
+                <input
+                  type="text"
+                  id="contactWebsite"
+                  name="website"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="formGroup">
+                <label for="contactName">Your name</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="formGroup">
+                <label for="contactEmail">Email address</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="formGroup">
+                <label for="contactSubject">Subject</label>
+                <input
+                  type="text"
+                  id="contactSubject"
+                  name="subject"
+                  placeholder="What would you like to discuss?"
+                  required
+                />
+              </div>
+
+              <div class="formGroup">
+                <label for="contactMessage">Your message</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me a little about your project or enquiry..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary contactSubmit">
+                Send Message
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+
+              <p class="formStatus" id="formStatus" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footerContent">
+          <div class="footerBrand">
+            <a href="#home" class="logo" aria-label="DANOVA - Home">
+              DANOVA<span>.</span>
+            </a>
+
+            <p>
+              Building digital experiences, creating meaningful content, and
+              helping ideas grow.
+            </p>
+          </div>
+
+          <div class="footerNavigation">
+            <h3>Quick Links</h3>
+
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footerSocial">
+            <h3>Connect With Me</h3>
+
+            <div class="socialLinks">
+              <!-- Replace these placeholder URLs with your real profiles -->
+              <a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; <span id="currentYear"></span> DANOVA. All rights reserved.
+          </p>
+
+          <a href="#home" class="backToTop">
+            Back to top <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

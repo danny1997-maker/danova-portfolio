@@ -1,0 +1,253 @@
+/* Universal styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Root font size of 10px */
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-height);
+}
+
+/* Css variables */
+:root {
+  /*--------------- Color pallettes ---------------- */
+  /* Main background */
+  --main-bckg: #080b14;
+  /* Secondary background */
+  --sec-bckg: #101625;
+  /* Card background */
+  --slt-navy: #151e30;
+  /* Primary accent */
+  --button-pry: #8b5cf6;
+  /* Primary accent hover */
+  --button-pry-hover: #7c3aed;
+  /* Secondary accent */
+  --button-sec: #22d3ee;
+  /* Secondary accent hover */
+  --button-sec-hover: #0891b2;
+  /* Main text */
+  --header-color: #f8fafc;
+  /* Secondary text */
+  --body-color: #94a3b8;
+  /* Border */
+  --brd-color: #263247;
+  /* Success */
+  --success-color: #34d399;
+  /* Important color */
+  --imp-color: linear-gradient(135deg, #8b5cf6, #22d3ee);
+  /* Shadow */
+  --shadow-glow: 0 0 20px rgba(139, 92, 246, 0.35);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.25);
+  /* Nuetral colors */
+  --white: #ffffff;
+  --black: #000000;
+  --error-color: #e03131;
+
+  /* --------------- Typography -------------- */
+  /* Font family */
+  --font-family-ui: "Inter", sans-serif;
+  --font-family-heading: "Space Grotesk", sans-serif;
+
+  /* ------------ Font sizes -------------- */
+  --hero-heading: clamp(4rem, 4.5vw, 5.8rem);
+  --h1: clamp(3.6rem, 4vw, 4.5rem);
+  --h2: clamp(3.2rem, 3.5vw, 4.2rem);
+  --h3: clamp(2.6rem, 2.8vw, 3.2rem);
+  --h4: 2.4rem;
+  --h5: 2rem;
+  --h6: 1.8rem;
+  --card-heading: 2.4rem;
+  --sub-heading: 2rem;
+  --body-text: 1.6rem;
+  --small-text: 1.4rem;
+  --navigation-font-sizes: 1.5rem;
+  --button-font-sizes: 1.5rem;
+
+  /* Line height */
+  --lh-h1: 1.1;
+  --lh-h2: 1.15;
+  --lh-h3: 1.2;
+  --lh-h4: 1.25;
+  --lh-h5: 1.3;
+  --lh-h6: 1.4;
+  --lh-body: 1.5;
+  --lh-ui: 1.3;
+
+  /* Letter spacing */
+  --ls-h1: -0.03em;
+  --ls-h2: -0.025em;
+  --ls-h3: -0.02em;
+  --ls-h4: -0.015em;
+  --ls-h5: -0.01em;
+  --ls-h6: normal;
+  --ls-body-text: normal;
+  --ls-buttons: 0.01em;
+
+  /* Font weight */
+  --weight-heading: 700;
+  --weight-body-text: 400;
+  --weight-ui: 500;
+
+  /* Spacing System */
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.2rem;
+  --space-4: 1.6rem;
+  --space-5: 2.4rem;
+  --space-6: 3.2rem;
+  --space-7: 4.8rem;
+  --space-8: 6.4rem;
+  --space-9: 8rem;
+  --space-10: 9.6rem;
+
+  /* Layout and dimension */
+  --container-width: 120rem;
+  --full-width: 100%;
+  --header-height: 8rem;
+  --margin: 0 auto;
+  --container-padding: clamp(1.8rem, 2vw, 2.4rem);
+  --section-padding: clamp(6rem, 7vw, 9.6rem);
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  --transition-all: all 0.3s ease;
+
+  /* Border */
+  --border: 1px solid;
+
+  /* Z-index */
+  --z-base: 1;
+  --z-dropdown: 10;
+  --z-sticky: 100;
+  --z-overlay: 500;
+  --z-modal: 1000;
+  --z-toast: 1500;
+
+  /* Opacity */
+  --opacity-muted: 0.6;
+  --opacity-subtle: 0.3;
+  --opacity-overlay: 0.75;
+  --opacity-disabled: 0.5;
+
+  /* Breakpoints */
+  --bp-mobile: 480px;
+  --bp-tablet: 768px;
+  --bp-laptop: 1024px;
+  --bp-desktop: 1200px;
+}
+
+/* Global body styles */
+body {
+  font-family: var(--font-family-ui);
+  font-size: var(--body-text);
+  font-weight: var(--weight-body-text);
+  color: var(--body-color);
+  letter-spacing: var(--ls-body-text);
+  line-height: var(--lh-body);
+  background-color: var(--main-bckg);
+}
+
+/* Global link styles */
+a {
+  font-family: var(--font-family-ui);
+  font-weight: var(--weight-ui);
+  font-size: var(--navigation-font-sizes);
+  letter-spacing: var(--ls-h6);
+  line-height: var(--lh-ui);
+  text-decoration: none;
+  color: var(--body-color);
+}
+
+/* List style global styles */
+ol,
+ul {
+  list-style: none;
+}
+
+/* Heading global styles */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--header-color);
+  font-family: var(--font-family-heading);
+  font-weight: var(--weight-heading);
+}
+
+h1 {
+  font-size: var(--h1);
+  letter-spacing: var(--ls-h1);
+  line-height: var(--lh-h1);
+}
+
+h2 {
+  font-size: var(--h2);
+  letter-spacing: var(--ls-h2);
+  line-height: var(--lh-h2);
+}
+
+h3 {
+  font-size: var(--h3);
+  letter-spacing: var(--ls-h3);
+  line-height: var(--lh-h3);
+}
+
+h4 {
+  font-size: var(--h4);
+  letter-spacing: var(--ls-h4);
+  line-height: var(--lh-h4);
+}
+
+h5 {
+  font-size: var(--h5);
+  letter-spacing: var(--ls-h5);
+  line-height: var(--lh-h5);
+}
+
+h6 {
+  font-size: var(--h6);
+  letter-spacing: var(--ls-h6);
+  line-height: var(--lh-h6);
+}
+
+.containerWidth {
+  max-width: var(--container-width);
+  width: var(--full-width);
+  margin: var(--margin);
+  margin-bottom: var(--space-10);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--button-sec);
+  outline-offset: 4px;
+}
